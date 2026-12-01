@@ -19,4 +19,4 @@ def calcular_imc(peso_kg, altura_m):
 def calcular_consumo_agua(peso_kg):
     """Recebe o peso (kg) e devolve o consumo diário de água em litros (35 mL por kg)."""
     _validar_positivo(peso_kg, "peso")
-    return round(peso_kg * 30 / 1000, 2)
+    return round(peso_kg * 35 / 1000, 2)
