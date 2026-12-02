@@ -126,7 +126,8 @@ Error: Process completed with exit code 1.
 
 ## Etapa 8 — Documentação final
 
-- **Commit final do README e deste registro:** `_______`
+- **Commit final do README e deste registro:** `4d2e394
+ `
 
 ## Dificuldades encontradas (opcional)
 
